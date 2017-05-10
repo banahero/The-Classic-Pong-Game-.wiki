@@ -450,7 +450,9 @@ public:
               t_pad2 = TPAD_MAX;
       
   }
- **__void update()__** // This timer part i got it from an example code on github
+// This timer part i got it from an example code on GitHub from the Matteo Rotundo pong example i used this to increase the pace of the ball when the paddle hit is in a different direction 
+ 
+**__void update()__** 
   **__{ __**
     **__unsigned long currentMillis;   __**
     **__unsigned long previousMillis1 = 0;__**
